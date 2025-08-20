@@ -1,0 +1,149 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #fdf6f0;   /* fundo bege claro */
+  color: #3b2d2d;              /* marrom escuro */
+  display: flex;
+  justify-content: center;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  padding: 0 16px;
+}
+
+header {
+  background: linear-gradient(90deg, #5c3317, #8b4513); /* marrom chocolate */
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  border-radius: 0 0 12px 12px;
+}
+
+header h1 {
+  margin: 0;
+  transition: transform 0.3s ease;
+}
+
+header h1:hover {
+  transform: scale(1.05);
+}
+
+header p {
+  max-width: 700px;
+  margin: 10px auto;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+main {
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+h2 {
+  margin-top: 24px;
+  color: #5c3317;   /* chocolate */
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #8b4513;
+  margin-top: 4px;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+h2:hover::after {
+  width: 100px;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+li:hover {
+  background: #f3e1d5;  /* bege suave */
+  transform: translateX(5px);
+}
+
+.info {
+  background: #fce9dd;
+  border: 1px solid #f5cdb5;
+  padding: 12px;
+}
+
+.recipe-image {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #f5cdb5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.image-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+  .recipe-image {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .recipe-image {
+    max-width: 100%;
+  }
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu li {
+  display: inline;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #fff;  /* cor clara no header */
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

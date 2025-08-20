@@ -141,3 +141,33 @@ header p {
     max-width: 100%;
   }
 }
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu li {
+  display: inline;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #fff; /* branco no header */
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.menu a.active {
+  background: rgba(255, 255, 255, 0.3);
+}
